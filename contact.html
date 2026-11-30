@@ -26,41 +26,46 @@
   <main>
     <section class="hero">
       <h1>Custom Orders &amp; Inquiries</h1>
-      <p>Planning a celebration cake, office pastry box, or special event order? Send us your details below.</p>
+      <p>Planning a celebration cake, office pastry box, or special event order? Send us your details below—any items you saved on the Products page are pre-filled automatically.</p>
     </section>
-    <form action="#" method="post">
+    <form id="inquiry-form" action="#" method="post" novalidate>
       <fieldset>
         <legend>Contact Information</legend>
-        <label>
+        <label for="full-name">
           Full Name
-          <input type="text" name="name" placeholder="Jane Doe" required />
+          <input type="text" id="full-name" name="name" placeholder="Jane Doe" required />
+          <span id="name-error" class="error-message" aria-live="polite"></span>
         </label>
-        <label>
+        <label for="email-address">
           Email Address
-          <input type="email" name="email" placeholder="jane@example.com" required />
+          <input type="email" id="email-address" name="email" placeholder="jane@example.com" required />
+          <span id="email-error" class="error-message" aria-live="polite"></span>
         </label>
       </fieldset>
       <fieldset>
         <legend>Order Details</legend>
-        <label>
+        <label for="order-type">
           Order Type
-          <select name="order_type">
+          <select id="order-type" name="order_type">
             <option value="custom-cake">Custom Celebration Cake</option>
             <option value="pastry-box">Event Pastry Box</option>
             <option value="bread-preorder">Bread Pre-Order</option>
             <option value="general">General Question</option>
           </select>
         </label>
-        <label>
+        <label for="order-notes">
           Notes &amp; Pickup Date
-          <textarea name="notes" rows="4" placeholder="Share flavors, guest count, or preferred pickup date..."></textarea>
+          <textarea id="order-notes" name="notes" rows="4" placeholder="Share flavors, guest count, or preferred pickup date (minimum 15 characters)..."></textarea>
+          <span id="notes-error" class="error-message" aria-live="polite"></span>
         </label>
       </fieldset>
+      <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
       <button type="submit">Send Inquiry</button>
     </form>
   </main>
   <footer>
     <p>&copy; 2026 North Star Bakery. Baked fresh in the neighborhood.</p>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>
