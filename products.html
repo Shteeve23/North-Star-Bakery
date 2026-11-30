@@ -26,33 +26,33 @@
   <main>
     <section class="hero">
       <h1>Daily Bakes &amp; Pre-Orders</h1>
-      <p>Freshly pulled from the oven each morning. Reserve loaves and pastry boxes ahead of your commute or weekend gathering.</p>
+      <p>Filter our daily menu by category and save your favorite bakes to a pre-order list stored automatically in your browser.</p>
+      <div class="filter-bar" role="group" aria-label="Filter baked goods by category">
+        <button type="button" class="filter-btn active" data-category="all">All Bakes</button>
+        <button type="button" class="filter-btn" data-category="breads">Breads</button>
+        <button type="button" class="filter-btn" data-category="pastries">Pastries</button>
+        <button type="button" class="filter-btn" data-category="cakes">Cakes</button>
+      </div>
     </section>
-    <section class="card-container">
-      <article class="card">
-        <h2>Country Sourdough Boule</h2>
-        <p>Naturally leavened 24-hour ferment with a caramelized crust and open, tender crumb.</p>
-        <p class="price">$8.50</p>
-      </article>
-      <article class="card">
-        <h2>Brown Butter Croissant</h2>
-        <p>Crisp, honeycomb layers made with cultured butter and toasted nutty notes.</p>
-        <p class="price">$4.75</p>
-      </article>
-      <article class="card">
-        <h2>Morning Pastry Box (6-Pack)</h2>
-        <p>An assortment of croissants, cardamom buns, and seasonal fruit danishes ideal for meetings or family mornings.</p>
-        <p class="price">$26.00</p>
-      </article>
-      <article class="card">
-        <h2>Seasonal Celebration Cake</h2>
-        <p>Three-layer sponge cake finished with whipped mascarpone or swiss meringue buttercream.</p>
-        <p class="price">$48.00</p>
-      </article>
+    <section class="wishlist-panel" aria-live="polite">
+      <div class="wishlist-header">
+        <h2>Your Saved Pre-Order List</h2>
+        <span id="wishlist-count" class="badge">0 items saved</span>
+      </div>
+      <ul id="wishlist-items" class="wishlist-list">
+        <li>No items saved yet.</li>
+      </ul>
+      <div class="wishlist-actions">
+        <strong id="wishlist-total">Estimated Total: $0.00</strong>
+        <a href="contact.html" class="btn">Request Pre-Order on Contact Page</a>
+        <button type="button" id="clear-wishlist-btn" class="btn-secondary">Clear Saved List</button>
+      </div>
     </section>
+    <section id="product-list" class="card-container"></section>
   </main>
   <footer>
     <p>&copy; 2026 North Star Bakery. Baked fresh in the neighborhood.</p>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>
